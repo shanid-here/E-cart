@@ -9,7 +9,6 @@ import {
   updateQuantity,
 } from "../../services/cartService";
 import type { Product } from "../../model/Product";
-import { Link } from "react-router-dom";
 
 const Cart: React.FC = () => {
   const [items, setItems] = useState<Product[]>([]);
